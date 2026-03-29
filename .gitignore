@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+tweet_history.json
+trades.csv
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.DS_Store
